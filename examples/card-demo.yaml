@@ -1,0 +1,7 @@
+# 粘贴到一张手动卡片。无需绑定，演示只在当前页面运行。
+type: custom:lumen-house-card
+mode: demo
+layout: auto
+view: isometric
+daylight: day
+room: lounge

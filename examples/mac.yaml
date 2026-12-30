@@ -1,0 +1,11 @@
+# Mac 宽屏，窄窗口自动改用单栏。
+# 仅在 HA 卡片编辑器内选择实体，核实后再打开控制。
+type: custom:lumen-house-card
+mode: home_assistant
+layout: desktop
+view: isometric
+daylight: day
+room: lounge
+controls: false
+entities: {}
+locked: []

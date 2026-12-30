@@ -1,0 +1,460 @@
+.mobile {
+  max-width: 610px;
+  margin: auto;
+}
+@container house (width >= 960px) {
+  .desktop .shell {
+    max-width: 1860px;
+  }
+  .desktop .stage {
+    min-height: clamp(560px, calc(100svh - 255px), 1050px);
+  }
+}
+@container house (width < 1170px) {
+  .scene-art {
+    width: 50%;
+    height: 68%;
+  }
+  .scene {
+    justify-content: start;
+    gap: 3px;
+  }
+  .scene small {
+    max-width: 66%;
+    line-height: 1.38;
+  }
+  .guide {
+    display: none;
+  }
+  .seg [data-do='plan'],
+  .seg [data-do='isometric'] {
+    padding: 0 10px;
+  }
+  .seg [data-do='plan'] span,
+  .seg [data-do='isometric'] span {
+    display: none;
+  }
+  .shell {
+    padding-left: 18px;
+    padding-right: 18px;
+    --gap: 14px;
+  }
+}
+@container house (width < 960px) {
+  header {
+    min-height: 80px;
+  }
+  .shell {
+    padding-left: clamp(10px, 3cqw, 26px);
+    padding-right: clamp(10px, 3cqw, 26px);
+    --gap: 14px;
+  }
+  .panels {
+    grid-template-columns: minmax(0, 1fr);
+    grid-template-rows: auto auto auto;
+    grid-template-areas: 'stage' 'scenes' 'side';
+  }
+  .stage {
+    min-height: 0;
+    height: clamp(430px, 77cqw, 640px);
+  }
+  .viewport {
+    inset: 5% 1.2% 5%;
+  }
+  .toolbar,
+  .hud {
+    margin-left: 13px;
+    margin-right: 13px;
+  }
+  .seg {
+    padding: 2px;
+  }
+  .rooms {
+    grid-template-columns: repeat(6, minmax(0, 1fr));
+    gap: 4px;
+  }
+  .rooms button {
+    padding: 0 4px;
+  }
+  .units {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    align-items: start;
+  }
+  .scenes {
+    gap: 10px;
+  }
+  .scene {
+    min-height: 96px;
+    padding: 16px;
+    border-radius: 19px;
+  }
+  .scene-art {
+    width: 43%;
+    height: 86%;
+  }
+  aside {
+    padding: 17px;
+  }
+  .room-head {
+    margin: 10px 0 7px;
+  }
+}
+@container house (width < 651px) {
+  .total {
+    display: none;
+  }
+  header {
+    gap: 10px;
+    min-height: 70px;
+  }
+  .logo {
+    width: 38px;
+    height: 38px;
+    border-radius: 13px;
+  }
+  .logo .ico {
+    width: 25px;
+  }
+  .mast h1 {
+    font-size: 19px;
+  }
+  .mast span {
+    font-size: 9px;
+  }
+  .mode {
+    font-size: 12px;
+    gap: 6px;
+    padding: 7px 10px;
+  }
+  .shell {
+    --r: 22px;
+    --gap: 11px;
+    max-width: 612px;
+  }
+  .stage {
+    height: clamp(343px, 91cqw, 492px);
+  }
+  .toolbar,
+  .hud {
+    margin: 8px 9px;
+  }
+  .hud {
+    margin-top: auto;
+  }
+  .viewport {
+    inset: 12.5% 0 12.5%;
+  }
+  .pin {
+    font-size: 12px;
+  }
+  .pin.area {
+    width: 54px;
+  }
+  .pin > span {
+    min-width: 48px;
+    height: 27px;
+    padding: 0 8px;
+    gap: 5px;
+  }
+  .seg .ico {
+    width: 18px;
+  }
+  .seg {
+    padding: 2px;
+    border-radius: 16px;
+  }
+  .scenes {
+    gap: 8px;
+  }
+  .scene {
+    min-height: 72px;
+    justify-content: start;
+    padding: 12px 8px 10px 12px;
+    border-radius: 17px;
+    gap: 2px;
+  }
+  .scene strong {
+    font-size: 16px;
+    gap: 0;
+  }
+  .scene small {
+    font-size: 11px;
+    max-width: 62%;
+  }
+  .scene-art {
+    width: 57%;
+    height: 77%;
+    right: -4%;
+  }
+  .scene:enabled small {
+    display: none;
+  }
+  aside {
+    padding: 10px 12px 14px;
+  }
+  .rooms {
+    padding: 3px;
+    gap: 2px;
+    border-radius: 17px;
+  }
+  .rooms button {
+    flex-direction: column;
+    gap: 4px;
+    font-size: 12px;
+    padding: 4px 0;
+    border-radius: 14px;
+    height: 56px;
+  }
+  .units {
+    grid-template-columns: 1fr;
+    gap: 8px;
+  }
+  .room-head {
+    margin: 6px 0 3px;
+    padding: 0 4px;
+  }
+  .room-head button {
+    margin-right: -10px;
+  }
+  .unit {
+    padding: 10px 14px;
+    border-radius: 18px;
+  }
+  h2 {
+    font-size: 19px;
+  }
+  .summary {
+    font-size: 12px;
+  }
+  footer {
+    line-height: 1.7;
+    flex-direction: column;
+    font-size: 11px;
+    gap: 1px;
+  }
+}
+@container house (width < 374px) {
+  .shell {
+    padding-left: 7px;
+    padding-right: 7px;
+  }
+  .stage {
+    height: 316px;
+  }
+  .toolbar,
+  .hud {
+    margin-left: 5px;
+    margin-right: 5px;
+  }
+  aside {
+    padding: 7px;
+  }
+  .scene {
+    padding: 9px;
+    min-height: 68px;
+  }
+  .rooms {
+    gap: 0;
+    padding: 2px;
+  }
+  .scene small {
+    font-size: 10px;
+  }
+  .room-head {
+    margin: 3px 0;
+  }
+  .unit {
+    padding: 9px 10px;
+  }
+  .logo {
+    height: 34px;
+    width: 34px;
+  }
+  .mast h1 {
+    font-size: 17px;
+  }
+  .mast span {
+    font-size: 8px;
+  }
+  header {
+    gap: 7px;
+    min-height: 61px;
+  }
+  header button {
+    margin-right: -6px;
+  }
+}
+@container house (width < 298px) {
+  .rooms {
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+  }
+  .seg {
+    padding: 1px;
+  }
+  .logo {
+    display: none;
+  }
+  .scene {
+    padding: 6px;
+  }
+  .scene strong {
+    font-size: 14px;
+  }
+  .actions button {
+    gap: 0;
+    font-size: 12px;
+  }
+  .unit .glyph {
+    display: none;
+  }
+  .hud .layers button[data-do='clean'] {
+    display: none;
+  }
+}
+@media (forced-colors: active) {
+  button,
+  .unit {
+    border: 1px solid ButtonText;
+  }
+  button[aria-pressed='true'],
+  button[aria-checked='true'] {
+    outline: 2px solid Highlight;
+  }
+}
+
+/* Short landscape screens keep a scrollable surface beside the gesture canvas. */
+@media (orientation: landscape) and (max-height: 540px) {
+  .mobile {
+    max-width: 100%;
+  }
+  @container house (width < 1040px) {
+    .shell {
+      padding: 0 10px 8px;
+      --gap: 10px;
+    }
+    header {
+      min-height: 55px;
+      padding: 4px 0;
+      gap: 8px;
+    }
+    .logo {
+      height: 34px;
+      width: 34px;
+      border-radius: 12px;
+    }
+    .logo svg {
+      width: 22px;
+    }
+    .mast h1 {
+      font-size: 17px;
+    }
+    .mast span {
+      font-size: 8px;
+    }
+    .toolbar,
+    .hud {
+      margin-left: 7px;
+      margin-right: 7px;
+    }
+    .toolbar {
+      margin-top: 7px;
+    }
+    .hud {
+      margin-bottom: 7px;
+    }
+    .viewport {
+      inset: 6% 0;
+    }
+    .seg {
+      padding: 2px;
+    }
+    .stage {
+      height: clamp(290px, calc(100svh - 65px), 430px);
+      min-height: 0;
+    }
+    .scene {
+      min-height: 70px;
+      justify-content: start;
+      font-size: 14px;
+      padding: 10px 9px;
+      gap: 1px;
+      border-radius: 16px;
+    }
+    .scene strong {
+      font-size: 15px;
+      gap: 0;
+    }
+    .scene-art {
+      width: 55%;
+      height: 74%;
+    }
+    .scene small {
+      font-size: 11px;
+    }
+    .scene:enabled small {
+      display: none;
+    }
+    .scenes {
+      align-self: start;
+      gap: 7px;
+    }
+  }
+  @container house (width >= 666px) and (width < 1040px) {
+    .shell {
+      max-width: 100%;
+    }
+    .panels {
+      grid-template-columns: minmax(0, 1fr) clamp(295px, 37cqw, 350px);
+      grid-template-areas: 'stage side' 'scenes side';
+      grid-template-rows: clamp(290px, calc(100svh - 65px), 430px) 1fr;
+    }
+    aside {
+      padding: 10px;
+      border-radius: 18px;
+    }
+    .rooms {
+      grid-template-columns: repeat(3, minmax(0, 1fr));
+      gap: 2px;
+      padding: 3px;
+    }
+    .rooms button {
+      font-size: 13px;
+    }
+    .room-head {
+      margin: 4px 0;
+      gap: 8px;
+    }
+    .room-head h2 {
+      font-size: 18px;
+    }
+    .room-head button {
+      margin-right: -4px;
+    }
+    .summary {
+      font-size: 12px;
+    }
+    .units {
+      grid-template-columns: 1fr;
+      gap: 8px;
+    }
+    .unit {
+      padding: 8px 12px;
+    }
+    .unit-name b {
+      font-size: 14px;
+    }
+    .choose {
+      gap: 7px;
+    }
+    .detail {
+      margin-top: 5px;
+    }
+    .adjust {
+      margin-top: 2px;
+    }
+    .actions button {
+      font-size: 13px;
+      gap: 4px;
+    }
+  }
+}

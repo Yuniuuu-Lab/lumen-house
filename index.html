@@ -1,0 +1,90 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; img-src 'self' file:; style-src 'unsafe-inline'; connect-src 'none'; base-uri 'none'; form-action 'none'">
+<meta name="referrer" content="no-referrer">
+<title>微光居所 · 部署与预览</title>
+<style>
+:root{color-scheme:light;--ink:#153633;--paper:#f5f3ec;--sea:#123f39;--sub:#516760}
+*{box-sizing:border-box}
+body{background:var(--paper);color:var(--ink);font:16px/1.75 -apple-system,BlinkMacSystemFont,"PingFang SC","Noto Sans CJK SC",sans-serif;margin:0 auto;padding:0 5vw 42px;max-width:1520px}
+header,nav,footer,.links{display:flex;align-items:center;gap:12px;flex-wrap:wrap}
+header,footer{justify-content:space-between}
+header{padding:28px 0 22px;border-bottom:1px solid #d4dbd0}
+header b{letter-spacing:.24em;font-size:14px}
+a{color:var(--sea);text-underline-offset:4px;text-decoration-color:#88a59b}
+nav a{font-size:14px;text-decoration:none;min-height:44px;display:flex;align-items:center;padding:0 9px}
+nav a:hover{text-decoration:underline}
+.hero{display:grid;grid-template-columns:2fr 3.25fr;gap:3.25vw;align-items:center;padding:58px 0}
+p,h1,h2,h3{margin:0}
+h1{font-size:clamp(40px,5.6vw,85px);line-height:1.2;font-weight:650;letter-spacing:.08em;margin:16px 0 22px}
+h2{font-size:clamp(24px,3vw,38px);line-height:1.44;letter-spacing:.03em;margin:8px 0 13px}
+h3{font-size:21px;line-height:1.5;margin:6px 0 12px}
+p{color:var(--sub)}
+.eyebrow{letter-spacing:.15em;font-size:12px;font-weight:620;color:#866434}
+.intro{font-size:clamp(16px,1.3vw,20px)}
+.preview{display:block;width:100%;height:auto;border-radius:12px}
+figure{position:relative;margin:0;padding-right:9%}
+figure .mac,figure .phone{border-radius:16px;box-shadow:0 22px 54px #26322326,0 0 0 1px #2b413713}
+figure .phone{position:absolute;right:0;width:22%;bottom:-4%;border:5px solid #fffcf5;border-radius:20px}
+.links{margin-top:25px}
+.links a{display:inline-flex;text-decoration:none;background:var(--sea);border-radius:100px;color:white;font-size:15px;font-weight:540;min-height:48px;padding:10px 24px;align-items:center}
+.links a.ghost{color:var(--sea);border:1px solid #b5c4bb;background:transparent}
+.links a:hover{filter:brightness(1.12)}
+.warn{border-radius:18px;background:#e7ebdf;border:1px solid #dce4d2;padding:19px 24px;margin:10px 0 52px}
+.warn b{margin-right:12px}
+#deploy{display:flex;align-items:end;justify-content:space-between;flex-wrap:wrap;gap:10px}
+.steps{display:grid;grid-template-columns:repeat(3,1fr);gap:14px;list-style:none;counter-reset:item;padding:0;margin:26px 0 48px}
+.steps li{padding:25px 24px;border-radius:20px;background:#fffef9;border:1px solid #1c352915;counter-increment:item}
+.steps li:before{content:counter(item,decimal-leading-zero);font-size:13px;color:#805721;font-weight:620;letter-spacing:.1em}
+.steps p{font-size:15px}
+code{font:14px/1.7 ui-monospace,Menlo,monospace;overflow-wrap:anywhere;background:#eeeae0;color:#69522f;border-radius:5px;padding:2px 3px}
+.split{display:grid;grid-template-columns:1fr 1fr;align-items:center;gap:4vw;padding:38px 0;border-top:1px solid #d3dbd1}
+.split .preview{border:1px solid #dfe0d6}
+details{border-top:1px solid #ced8cf;padding:16px 0}
+summary{font-size:18px;font-weight:610;cursor:pointer}
+details p{margin:8px 0}
+footer{border-top:1px solid #d2d8cf;padding:30px 0 8px;margin-top:32px;font-size:14px}
+@media(max-width:1000px){.steps{grid-template-columns:repeat(2,1fr)}.hero{grid-template-columns:1fr 1.38fr}.links a{padding:10px 15px}}
+@media(max-width:740px){body{padding:0 5vw 24px}header{padding:20px 0 4px;gap:5px}nav{gap:16px}nav a{font-size:13px;padding:0}.hero,.split{grid-template-columns:1fr;gap:26px;padding:28px 0}.hero{padding-bottom:40px}figure .phone{border-radius:12px;border-width:2px}figure .mac{border-radius:8px}h1{margin:8px 0 15px}h2{font-size:25px}.links{gap:10px;margin-top:18px}.links a{font-size:14px}.warn{font-size:14px;padding:15px 17px;margin:0 0 32px}.steps{grid-template-columns:1fr;margin:14px 0 28px}.steps li{padding:20px}.split .preview{grid-row:1}footer{justify-content:start}}
+</style>
+</head>
+<body>
+<header><b>LUMEN HOUSE</b><nav aria-label="指南"><a href="#deploy">安装顺序</a><a href="#materials">模型与材质</a><a href="docs/PRIVACY.md">发布隐私</a></nav></header>
+<main>
+<section class="hero">
+<div>
+<div class="eyebrow">HOME ASSISTANT　/　01</div>
+<h1>微光居所</h1>
+<p class="intro">在立体住宅里选一个房间，调灯、开帘，试试晚餐时的光。Mac 与 iPhone 共用一张控制卡。</p>
+<div class="links"><a href="dist/demo.html">进入样板间　↗</a><a class="ghost" href="#deploy">连接我的 HA</a></div>
+</div>
+<figure><img class="mac preview" src="docs/images/desktop.png" alt="电脑端三维样板间"><img class="phone preview" src="docs/images/mobile.png" alt="手机端控制卡"></figure>
+</section>
+<div class="warn"><b>先离线体验</b>样板间使用虚构户型和演示设备。无需账号、安装或联网，刷新即可恢复。接入真实设备时，只把通用 JS 模块放到 HA 的公开静态目录。</div>
+<section id="deploy">
+<div><div class="eyebrow">SETUP　/　02</div><h2>从一张卡片开始</h2><p>已有 HA 可直接复用。使用成品无需安装 Node.js、HACS 或建模软件。</p></div>
+<a href="docs/INSTALL.md">查看完整部署手册</a>
+</section>
+<ol class="steps">
+<li><h3>准备 HA</h3><p>备份现有实例，确认目标灯光和窗帘能在原生页面操作。首次在 Apple 芯片 Mac 建站时，可使用官方安装器、UTM 和 Home Assistant OS。</p></li>
+<li><h3>复制一个文件</h3><p>将 <a href="dist/lumen-house.js" download>lumen-house.js</a> 放入 HA 配置目录下的 <code>www/lumen-house/</code>。首次创建 <code>www</code> 后安排一次 HA 重启。</p></li>
+<li><h3>注册资源</h3><p>在「设置 → 仪表盘 → 右上角菜单 → 资源」添加 JavaScript 模块。填写 <code>/local/lumen-house/lumen-house.js?v=1.0.0</code>，保存并刷新页面。</p></li>
+<li><h3>新建面板</h3><p>新建空白仪表盘，选择面板视图。添加「微光居所」，也可使用<a href="examples/card-demo.yaml">演示卡片配置</a>。一个面板视图只放一张卡。</p></li>
+<li><h3>私下绑定设备</h3><p>在卡片编辑器选择 Home Assistant。按房间选择实体，先只读核对，再打开控制。使用<a href="examples/auto.yaml">自适应配置</a>，两端只需绑定一次。</p></li>
+<li><h3>手机打开同一页</h3><p>用 iPhone 的 Safari 或 HA Companion 登录同一实例。Safari 可以把页面添加到主屏幕。异地使用先接入已验证的专网。</p></li>
+</ol>
+<section class="split" id="materials">
+<div><div class="eyebrow">MATERIALS　/　03</div><h2>从木纹到一层薄纱</h2><p>12 种主材，46 款表面。每张程序纹理独立导出，也嵌在同一份 GLB 中。调整源文件即可同步生成三维模型与卡片。</p>
+<div class="links"><a href="dist/materials.html">翻阅材质手册</a><a class="ghost" href="dist/lumen-house.glb" download>下载 GLB</a></div></div>
+<img class="preview" src="docs/images/palette.png" alt="浅木、石材、玻璃与织物色样">
+</section>
+<details><summary>Mac 和手机要分别安装吗？</summary><p>推荐共用一张卡。要单独安排默认视图，可选择 <a href="examples/mac.yaml">Mac 宽屏</a>或 <a href="examples/iphone.yaml">iPhone 竖屏</a>。单独打开演示文件不会连接你的设备。</p></details>
+<details><summary>如何确认窗帘真的动了？</summary><p>界面区分请求接收和 HA 状态回报。现场动作仍需核实，不能仅凭位置变化推断由哪一个控制器触发。没有回报时请先检查对应实体，避免重复发令。</p></details>
+<details><summary>哪些文件可以公开？</summary><p>仅分享检查过的发行包。真实的户型、地址、备份、日志、配对码和设备映射要保留在独立私有环境。HA 的 <code>www</code> 文件可以免登录下载。</p></details>
+</main>
+<footer><span>微光居所　·　1.0.0　·　MIT</span><nav><a href="README.md">项目说明</a><a href="docs/CONTROLS.md">控制说明</a><a href="docs/MODEL.md">建模指南</a><a href="CONTRIBUTING.md">开发手册</a></nav></footer>
+</body></html>
+

@@ -1,0 +1,27 @@
+{
+  "name": "lumen-house-card",
+  "version": "1.0.0",
+  "description": "Local 3D home dashboard for Home Assistant · 立体住宅与灯光控制",
+  "type": "module",
+  "license": "MIT",
+  "private": true,
+  "engines": {
+    "node": ">=22.12"
+  },
+  "scripts": {
+    "build": "node tools/build.mjs",
+    "test": "node --test tests/*.test.mjs",
+    "start": "node tools/serve.mjs",
+    "check": "npm run build && npm test && node tools/check.mjs",
+    "audit:files": "node tools/check.mjs",
+    "seal": "node tools/check.mjs --seal",
+    "release": "npm run check && node tools/release.mjs"
+  },
+  "dependencies": {
+    "three": "0.180.0"
+  },
+  "devDependencies": {
+    "esbuild": "0.28.1",
+    "yaml": "2.9.1"
+  }
+}

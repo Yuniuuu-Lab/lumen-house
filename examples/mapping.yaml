@@ -1,0 +1,33 @@
+# 只读示意。所有 ID 都是虚构占位符。实际配置放在 HA 私有仪表盘。
+type: custom:lumen-house-card
+mode: home_assistant
+layout: auto
+view: isometric
+daylight: day
+room: lounge
+controls: false
+locked:
+  - linen
+  - drape
+  - shade
+  - screen
+  - soft
+  - meal
+  - focus
+entities:
+  ceiling: light.lumen_example_main
+  reading: light.lumen_example_read
+  linen: cover.lumen_example_sheer
+  screen: media_player.lumen_example_media
+  pendant: light.lumen_example_pendant
+  counter: light.lumen_example_counter
+  pillow: light.lumen_example_bedside
+  rest: light.lumen_example_suite
+  drape: cover.lumen_example_drape
+  desk: light.lumen_example_desk
+  shade: cover.lumen_example_shade
+  mirror: light.lumen_example_mirror
+  tree: light.lumen_example_terrace
+  soft: scene.lumen_example_soft
+  meal: scene.lumen_example_meal
+  focus: scene.lumen_example_focus

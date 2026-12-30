@@ -1,0 +1,324 @@
+{
+  "plaster": {
+    "color": "#f3f0ea",
+    "roughness": 0.92,
+    "metalness": 0,
+    "opacity": 1,
+    "texture": null
+  },
+  "rim": {
+    "color": "#f3f2ee",
+    "roughness": 0.9,
+    "metalness": 0,
+    "opacity": 1,
+    "texture": null
+  },
+  "ledge": {
+    "color": "#d6ccc0",
+    "roughness": 0.86,
+    "metalness": 0,
+    "opacity": 1,
+    "texture": null
+  },
+  "reveal": {
+    "color": "#3b3833",
+    "roughness": 0.62,
+    "metalness": 0,
+    "opacity": 1,
+    "texture": null
+  },
+  "ink": {
+    "color": "#292d2e",
+    "roughness": 0.5,
+    "metalness": 0.12,
+    "opacity": 1,
+    "texture": null
+  },
+  "clay": {
+    "color": "#c7a38b",
+    "roughness": 0.89,
+    "metalness": 0,
+    "opacity": 1,
+    "texture": null
+  },
+  "shell": {
+    "color": "#e4dacf",
+    "roughness": 0.86,
+    "metalness": 0,
+    "opacity": 1,
+    "texture": null
+  },
+  "tile": {
+    "color": "#dacfc0",
+    "roughness": 0.45,
+    "metalness": 0.04,
+    "opacity": 1,
+    "texture": "textures/stone.png"
+  },
+  "bathTile": {
+    "color": "#c5bcae",
+    "roughness": 0.51,
+    "metalness": 0.08,
+    "opacity": 1,
+    "texture": "textures/stone.png"
+  },
+  "marble": {
+    "color": "#fffaf0",
+    "roughness": 0.33,
+    "metalness": 0.07,
+    "opacity": 1,
+    "texture": "textures/stone.png"
+  },
+  "limestone": {
+    "color": "#e7d9c1",
+    "roughness": 0.55,
+    "metalness": 0.05,
+    "opacity": 1,
+    "texture": "textures/stone.png"
+  },
+  "oak": {
+    "color": "#c5a38b",
+    "roughness": 0.65,
+    "metalness": 0,
+    "opacity": 1,
+    "texture": "textures/boards.png"
+  },
+  "walnut": {
+    "color": "#725142",
+    "roughness": 0.57,
+    "metalness": 0,
+    "opacity": 1,
+    "texture": "textures/grain.png"
+  },
+  "ash": {
+    "color": "#b89c84",
+    "roughness": 0.54,
+    "metalness": 0,
+    "opacity": 1,
+    "texture": "textures/grain.png"
+  },
+  "slat": {
+    "color": "#84624e",
+    "roughness": 0.62,
+    "metalness": 0,
+    "opacity": 1,
+    "texture": "textures/grain.png"
+  },
+  "nightOak": {
+    "color": "#48372f",
+    "roughness": 0.6,
+    "metalness": 0,
+    "opacity": 1,
+    "texture": "textures/grain.png"
+  },
+  "cream": {
+    "color": "#e7dfd1",
+    "roughness": 0.79,
+    "metalness": 0,
+    "opacity": 1,
+    "texture": null
+  },
+  "metal": {
+    "color": "#646869",
+    "roughness": 0.29,
+    "metalness": 0.47,
+    "opacity": 1,
+    "texture": null
+  },
+  "brass": {
+    "color": "#b99e70",
+    "roughness": 0.3,
+    "metalness": 0.55,
+    "opacity": 1,
+    "texture": null
+  },
+  "steel": {
+    "color": "#aeb5b7",
+    "roughness": 0.22,
+    "metalness": 0.65,
+    "opacity": 1,
+    "texture": null
+  },
+  "porcelain": {
+    "color": "#f8f5ed",
+    "roughness": 0.31,
+    "metalness": 0,
+    "opacity": 1,
+    "texture": null
+  },
+  "cotton": {
+    "color": "#fbf5ed",
+    "roughness": 0.9,
+    "metalness": 0,
+    "opacity": 1,
+    "texture": "textures/weave.png"
+  },
+  "bone": {
+    "color": "#f3eadd",
+    "roughness": 0.94,
+    "metalness": 0,
+    "opacity": 1,
+    "texture": "textures/weave.png"
+  },
+  "linen": {
+    "color": "#e0d3c2",
+    "roughness": 0.89,
+    "metalness": 0,
+    "opacity": 1,
+    "texture": "textures/weave.png"
+  },
+  "rug": {
+    "color": "#f0e5d2",
+    "roughness": 0.97,
+    "metalness": 0,
+    "opacity": 1,
+    "texture": "textures/weave.png"
+  },
+  "flax": {
+    "color": "#b7ab94",
+    "roughness": 0.94,
+    "metalness": 0,
+    "opacity": 1,
+    "texture": "textures/weave.png"
+  },
+  "cord": {
+    "color": "#a28c74",
+    "roughness": 0.79,
+    "metalness": 0,
+    "opacity": 1,
+    "texture": null
+  },
+  "moss": {
+    "color": "#6c7566",
+    "roughness": 0.87,
+    "metalness": 0,
+    "opacity": 1,
+    "texture": "textures/weave.png"
+  },
+  "sage": {
+    "color": "#a9afa0",
+    "roughness": 0.95,
+    "metalness": 0,
+    "opacity": 1,
+    "texture": "textures/weave.png"
+  },
+  "plum": {
+    "color": "#836752",
+    "roughness": 0.85,
+    "metalness": 0,
+    "opacity": 1,
+    "texture": "textures/weave.png"
+  },
+  "amber": {
+    "color": "#c68142",
+    "roughness": 0.66,
+    "metalness": 0,
+    "opacity": 1,
+    "texture": null
+  },
+  "teal": {
+    "color": "#315758",
+    "roughness": 0.7,
+    "metalness": 0,
+    "opacity": 1,
+    "texture": null
+  },
+  "leaf": {
+    "color": "#506c4a",
+    "roughness": 0.85,
+    "metalness": 0,
+    "opacity": 1,
+    "texture": null
+  },
+  "herb": {
+    "color": "#769062",
+    "roughness": 0.88,
+    "metalness": 0,
+    "opacity": 1,
+    "texture": null
+  },
+  "pear": {
+    "color": "#a4b57b",
+    "roughness": 0.79,
+    "metalness": 0,
+    "opacity": 1,
+    "texture": null
+  },
+  "soil": {
+    "color": "#4b3c34",
+    "roughness": 1,
+    "metalness": 0,
+    "opacity": 1,
+    "texture": null
+  },
+  "terra": {
+    "color": "#a65837",
+    "roughness": 0.77,
+    "metalness": 0,
+    "opacity": 1,
+    "texture": null
+  },
+  "display": {
+    "color": "#162526",
+    "roughness": 0.23,
+    "metalness": 0.21,
+    "opacity": 1,
+    "texture": null
+  },
+  "printed": {
+    "color": "#f3eee2",
+    "roughness": 0.74,
+    "metalness": 0,
+    "opacity": 1,
+    "texture": null
+  },
+  "water": {
+    "color": "#8caaab",
+    "roughness": 0.24,
+    "metalness": 0.09,
+    "opacity": 1,
+    "texture": null
+  },
+  "veil": {
+    "color": "#eeebe1",
+    "roughness": 0.89,
+    "metalness": 0,
+    "opacity": 0.75,
+    "texture": "textures/weave.png"
+  },
+  "glass": {
+    "color": "#9da9ab",
+    "roughness": 0.08,
+    "metalness": 0.08,
+    "opacity": 0.28,
+    "texture": null
+  },
+  "coffee": {
+    "color": "#654236",
+    "roughness": 0.48,
+    "metalness": 0,
+    "opacity": 1,
+    "texture": null
+  },
+  "taupe": {
+    "color": "#91806c",
+    "roughness": 0.85,
+    "metalness": 0,
+    "opacity": 1,
+    "texture": null
+  },
+  "mist": {
+    "color": "#c6ccc5",
+    "roughness": 0.52,
+    "metalness": 0,
+    "opacity": 1,
+    "texture": null
+  },
+  "butter": {
+    "color": "#f0c589",
+    "roughness": 0.37,
+    "metalness": 0,
+    "opacity": 1,
+    "texture": null
+  }
+}
