@@ -65,7 +65,7 @@ npm start
 
 ## 贡献者
 
-[**Codex**](https://github.com/codex) 是 OpenAI 的编程助手，参与开发了 Home Assistant 卡片和 3D 样板间，编写了灯位避让与模拟控制测试，并协助核对公开文件的隐私和完整性。
+[**Codex**](https://github.com/codex) 是 OpenAI 的编程助手，参与开发了 Home Assistant 卡片和 3D 样板间，编写了灯位避让与模拟控制测试，并协助核对公开文件的隐私和完整性。[查看贡献记录与验证方法](CONTRIBUTING.md#贡献记录)。
 
 ## 许可
 
