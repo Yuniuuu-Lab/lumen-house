@@ -63,6 +63,10 @@ npm start
 
 本机预览仅监听回环地址。安装到 HA 的成品已经打包，无需在 HA、Mac 或手机上额外安装 Node.js。修改后请依照[贡献指南](CONTRIBUTING.md)复查，尤其留意自建模型、图片、提交作者与设备配置。
 
+## 贡献者
+
+[**Codex**](https://github.com/codex) 是 OpenAI 的编程助手，参与开发了 Home Assistant 卡片和 3D 样板间，编写了灯位避让与模拟控制测试，并协助核对公开文件的隐私和完整性。
+
 ## 许可
 
 项目原创代码、虚构模型、纹理、图标、插图和说明采用 [MIT 许可](LICENSE)。Three.js 等依赖的声明见 [THIRD_PARTY.md](THIRD_PARTY.md)。本项目独立开发，与 Home Assistant、Apple 及设备厂商无隶属关系。
